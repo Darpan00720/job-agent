@@ -1,0 +1,4 @@
+.env
+jobs.csv
+*.docx
+__pycache__/
